@@ -177,7 +177,7 @@ export function createAppHandler({ distDir = DEFAULT_DIST_DIR, getPort = () => 3
       sendJson(res, 200, {
         ok: true,
         app: 'XSave',
-        version: '1.0.0',
+        version: '1.0.1',
         port,
         envProxy: resolveProxyUrl('', true) || null,
         lanUrls,

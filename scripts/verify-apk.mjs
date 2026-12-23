@@ -14,7 +14,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, '..');
 
-const apkPath = process.argv[2] || path.join(ROOT, 'release/XSave-v1.0.0-android.apk');
+const apkPath = process.argv[2] || path.join(ROOT, 'release/XSave-v1.0.1-android.apk');
 
 if (!fs.existsSync(apkPath)) {
   console.error(`[verify-apk] APK not found at: ${apkPath}`);

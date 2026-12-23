@@ -1,6 +1,6 @@
 {
   "name": "x-media-saver",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "XSave — 跨平台 X (Twitter) 图片、GIF 动图与视频下载器（PC Electron / Android Capacitor APK / PWA）",
   "private": true,
   "type": "module",

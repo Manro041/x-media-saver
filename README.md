@@ -52,7 +52,7 @@ npm run electron:build:linux
 ```
 
 ### 2. 安卓独立 APK（Capacitor）
-- **已编译签名安装包**：[release/XSave-v1.0.0-android.apk](./release/XSave-v1.0.0-android.apk)（可直接发送至安卓手机安装，支持 Android 5.1 ~ Android 15+）。
+- **已编译签名安装包**：[release/XSave-v1.0.1-android.apk](./release/XSave-v1.0.1-android.apk)（可直接发送至安卓手机安装，支持 Android 5.1 ~ Android 15+）。
   - 下载的图片、真 `.gif` 与视频自动保存至手机 **`DCIM/XSave`** 并实时刷新到**系统相册**；ZIP 压缩包保存至 **`Download/XSave`**。
   - 支持在 X (Twitter) 官方 App 中点击 **分享 → XSave** 直接拉起自动解析。
   - 默认自动走手机系统网络 / VPN（如 Clash Meta / v2rayNG），也可在「设置」中配置局域网 HTTP 代理。
