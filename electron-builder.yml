@@ -1,0 +1,33 @@
+appId: com.xsave.desktop
+productName: XSave
+copyright: Copyright © 2026 XSave
+directories:
+  output: release
+files:
+  - dist/**/*
+  - server/**/*
+  - shared/**/*
+  - electron/**/*
+  - package.json
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  artifactName: XSave-${version}-win-${arch}-${target}.${ext}
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+mac:
+  category: public.app-category.utilities
+  target:
+    - dmg
+linux:
+  target:
+    - AppImage
+  category: Utility

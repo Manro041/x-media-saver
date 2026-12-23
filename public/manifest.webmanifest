@@ -1,0 +1,27 @@
+{
+  "name": "XSave · X 媒体下载助手",
+  "short_name": "XSave",
+  "description": "跨平台 X (Twitter) 原画质图片、GIF 动图（自动转真 GIF）与高清视频下载工具",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07090d",
+  "theme_color": "#0b0e14",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}
